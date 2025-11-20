@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Famous Authors and Their Books</title>
+
+    <style>
+        body {
+            background-color: #b9f3f2;
+            font-family: Arial, sans-serif;
+        }
+
+        h1 {
+            text-align: center;
+            color: #b30000;
+            margin-top: 20px;
+        }
+
+        table {
+            margin: 0 auto;
+            border-collapse: collapse;
+            width: 35%;
+            background-color: white;
+        }
+
+        table, th, td {
+            border: 1px solid #444;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #e0e0e0;
+            font-weight: bold;
+        }
+
+        .content {
+            width: 80%;
+            margin: 20px auto;
+        }
+
+        ul, ol {
+            font-size: 16px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <h1>Famous Authors and Their Books</h1>
+
+    <table>
+        <tr>
+            <th>Author</th>
+            <th>Book Title</th>
+        </tr>
+        <tr>
+            <td>J.K. Rowling</td>
+            <td>Harry Potter and the Philosopher's Stone</td>
+        </tr>
+        <tr>
+            <td>George Orwell</td>
+            <td>1984</td>
+        </tr>
+        <tr>
+            <td>Jane Austen</td>
+            <td>Pride and Prejudice</td>
+        </tr>
+        <tr>
+            <td>F. Scott Fitzgerald</td>
+            <td>The Great Gatsby</td>
+        </tr>
+        <tr>
+            <td>Paulo Coelho</td>
+            <td>The Alchemist</td>
+        </tr>
+    </table>
+
+    <div class="content">
+        <h3>Unordered List: Genres</h3>
+        <ul>
+            <li>Fantasy</li>
+            <li>Dystopian</li>
+            <li>Romance</li>
+            <li>Classic Literature</li>
+            <li>Philosophical Fiction</li>
+        </ul>
+
+        <h3>Ordered List: Top 5 Popular Books</h3>
+        <ol>
+            <li>Harry Potter and the Philosopher's Stone</li>
+            <li>1984</li>
+            <li>Pride and Prejudice</li>
+            <li>The Great Gatsby</li>
+            <li>The Alchemist</li>
+        </ol>
+    </div>
+
+</body>
+</html>

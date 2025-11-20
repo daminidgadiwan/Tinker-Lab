@@ -1,0 +1,65 @@
+<head>
+  <meta charset="UTF-8">
+  <title>SIT Event - Student Registration</title>
+</head>
+<img src="C:\Users\Damini\OneDrive\Documents\symbiosis.jpeg" style="width:100px;height:100px">
+<body style="background-image: url('C:\Users\Damini\OneDrive\Pictures\symbiosislogo.jpeg'); 
+             background-size: cover; 
+             background-repeat: no-repeat; 
+             background-attachment: fixed;">
+ <h1 style="text-align:center; color: #3D4707;">🎓 SIT Event Registration Form 🎉</h1>
+  <form>
+    <!-- Text Input -->
+    <label for="name"><i><b>Full Name:-</i></b></label><br>
+    <input type="text" id="name" name="name" ><br><hr>
+
+    <label for="email"><i><b>Email Address:-</i></b></label><br>
+    <input type="email" id="email" name="email" ><br><hr>
+
+    <label for="PRN"><i><b>PRN:-</i></b></label><br>
+    <input type="text" id="prn" name="PRN" ><br><hr>
+    
+    <label for="age"><i><b>Age:-</i></b></label><br>
+    <input type="number" id="age" name="Age" min="1" max="25"><br><hr>
+
+    <label for="PRN"><i><b>Enter your phone no.:-</i></b></label><br>
+    <input type="tel" id="number" name="number" ><br><hr
+
+    <!-- Checkboxes -->
+    <p>A] Clubs you want to participate in:</p>
+    <input type="checkbox" id="IEEE" name="events[]" value="IEEE">IEEE club<br>
+    <input type="checkbox" id="CSI" name="events[]" value="CSI">CSI club<br>
+    <input type="checkbox" id="Sports" name="events[]" value="Sports">Sports club<br>
+    <input type="checkbox" id="Literary" name="events[]" value="Literary">Literary club<br><hr>
+   
+     <label>B]Which events would you like to participate in?</label><br>
+    <input type="checkbox" name="event" value="Coding Hackathon"> Coding Hackathon<br>
+    <input type="checkbox" name="event" value="Robotics"> Robotics Challenge<br>
+    <input type="checkbox" name="event" value="Cultural Fest"> Cultural Fest<br>
+    <input type="checkbox" name="event" value="Sports Meet"> Sports Meet<br><br><hr>
+
+    <!-- Radio Buttons -->
+    <p>Year of Study:</p>
+    <input type="radio" id="first" name="year" value="First Year" required> First Year<br>
+    <input type="radio" id="second" name="year" value="Second Year"> Second Year<br>
+    <input type="radio" id="third" name="year" value="Third Year"> Third Year<br>
+    <input type="radio" id="fourth" name="year" value="Fourth Year"> Fourth Year<br><hr>
+
+  <br>
+
+    <!-- File Upload -->
+    <label for="idcard">Upload Student ID Card (PDF/JPG):</label><br>
+    <input type="file" id="idcard" name="idcard" accept=".jpg,.jpeg,.png,.pdf" required><br><hr>
+
+    <!-- Hidden Control -->
+    <input type="hidden" name="event_id" value="SIT2025">
+
+    <!-- Buttons -->
+     <button type="submit" style="background:grey;">Submit</button>
+    <button type="reset" style="background:grey;">Reset</button>
+
+
+  </form>
+
+</body>
+</html>

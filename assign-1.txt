@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mixed OL and UL List</title>
+</head>
+<body>
+    <h2>Example: Ordered list with unordered sublist</h2>
+    <ol>
+        <li>Fruits
+            <ul>
+                <li>Apple</li>
+                <li>Banana</li>
+                <li>Orange</li>
+            </ul>
+        </li>
+        <li>Vegetables
+            <ul>
+                <li>Carrot</li>
+                <li>Broccoli</li>
+                <li>Spinach</li>
+            </ul>
+        </li>
+    </ol>
+
+    <h2>Example: Unordered list with ordered sublist</h2>
+    <ul>
+        <li>Top 3 Programming Languages
+            <ol>
+                <li>Python</li>
+                <li>JavaScript</li>
+                <li>C++</li>
+            </ol>
+        </li>
+        <li>Top 3 Sports
+            <ol>
+                <li>Football</li>
+                <li>Cricket</li>
+                <li>Tennis</li>
+            </ol>
+        </li>
+    </ul>
+</body>
+</html>

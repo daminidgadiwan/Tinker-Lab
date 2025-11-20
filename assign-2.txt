@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sample HTML Table</title>
+</head>
+<body>
+
+<h2>Sample Table</h2>
+
+<table border="1">
+    <tr>
+        <th>Sr. No</th>
+        <th>Name</th>
+        <th>Subject</th>
+        <th>Marks</th>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>John</td>
+        <td>Math</td>
+        <td>85</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>Sarah</td>
+        <td>Science</td>
+        <td>92</td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>Alex</td>
+        <td>English</td>
+        <td>78</td>
+    </tr>
+</table>
+
+</body>
+</html>

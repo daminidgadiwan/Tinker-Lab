@@ -1,0 +1,68 @@
+<html>
+   <head> 
+        <style>
+              .location{
+                         background-color:#60baae;
+                         color:black;
+                         border:2px solid black;
+                         margin:20px;
+                         paddind:20px;
+                         }
+               .second{
+                       background-color:#c2fcf3;
+                         color:black;
+                         border:2px solid black;
+                         margin:30px;
+                         paddind:10px;
+                         font-size:180%
+                         }
+               .third
+                     {
+                       background-color:4a8179;
+                         color:black;
+                         border:2px solid black;
+                         margin:40px;
+                         paddind:50px;
+                         font-size:130%
+                         }
+       </style>
+      </head>
+     <body>
+      <h1>PROGRAMMING LANGUAGES</h1>
+<div class="location">
+      <h2> Python</h2>
+<p>A high-level, interpreted language known for its clean syntax and readability. It's widely used in machine learning, data analysis, web development (Django, Flask), and scripting. Python's large standard library and community support make it ideal for rapid development.</p>
+</div>
+    
+
+<div class="second">
+     <h2>JavaScript</h2>
+<p>The main scripting language for web browsers, enabling dynamic content, animations, and interactive features. With Node.js, JavaScript is also used for backend development. It supports event-driven, functional, and object-oriented programming.</p>
+</div>
+
+<div class="third">
+<h2>Java</h2>
+<p>A class-based, object-oriented language that emphasizes portability and reliability. Programs run on the Java Virtual Machine (JVM), making them platform-independent. It’s widely used in Android apps, web servers, and enterprise software.</p>
+</div>
+
+
+
+<div class="location">
+<h2>C++</h2>
+<p>A powerful, compiled language combining procedural and object-oriented features. It gives developers control over memory and system resources, making it suitable for performance-critical applications like games, operating systems, and embedded software.</p>
+</div>
+
+
+<div class="second">
+<h2>Ruby</h2>
+<p>A dynamic, interpreted language focused on simplicity and developer happiness. Known for the Ruby on Rails framework, which enables rapid web application development. It supports multiple programming paradigms and clean, human-readable code.</p>
+</div>
+
+
+
+<div class="third">
+<h2>Go (Golang)</h2>
+<p>Designed by Google for simplicity and performance. It's statically typed and compiled, ideal for scalable backend systems and microservices. Go has built-in support for concurrency, making it great for networked and cloud-based applications.</p>
+</div>
+</body>
+</html>
